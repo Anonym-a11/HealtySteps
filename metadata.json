@@ -1,0 +1,6 @@
+{
+  "name": "Adım Sayar",
+  "description": "Günlük adım takibi, mesafe, kalori, yürüyüş oturumları ve haftalık istatistikler sunan sade adım sayar uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

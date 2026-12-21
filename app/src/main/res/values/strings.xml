@@ -1,0 +1,182 @@
+<resources>
+    <string name="app_name">Adım Sayar</string>
+
+    <!-- Navigation -->
+    <string name="nav_today">Bugün</string>
+    <string name="nav_history">Geçmiş</string>
+    <string name="nav_settings">Ayarlar</string>
+
+    <!-- Status Badges -->
+    <string name="status_sensor_active">Sensör Aktif</string>
+    <string name="status_sensor_detector">Adım Dedektörü</string>
+    <string name="status_sensor_accel">İvmeölçer Modu</string>
+    <string name="status_sensor_paused">Duraklatıldı</string>
+    <string name="status_sensor_permission">İzin Gerekli</string>
+    <string name="status_sensor_unavailable">Sensör Yok</string>
+
+    <!-- Today Screen -->
+    <string name="today_title">Bugün</string>
+    <string name="today_goal_label">Günlük Hedef: %1$s adım</string>
+    <string name="today_remaining">%1$s adım kaldı</string>
+    <string name="today_goal_reached">Günlük hedefe ulaşıldı!</string>
+    <string name="today_steps_unit">adım</string>
+    <string name="metric_distance">Mesafe</string>
+    <string name="metric_calories">Kalori</string>
+    <string name="metric_duration">Aktif Süre</string>
+    <string name="unit_km">%1$s km</string>
+    <string name="unit_kcal">%1$s kcal</string>
+    <string name="unit_min">%1$d dk</string>
+    <string name="action_pause">Duraklat</string>
+    <string name="action_resume">Devam Et</string>
+    <string name="action_add_steps">Adım Ekle</string>
+    <string name="week_mini_title">Son 7 Gün</string>
+    <string name="week_mini_see_all">Tümü</string>
+
+    <!-- Permission Banner -->
+    <string name="permission_title">Fiziksel Aktivite İzni</string>
+    <string name="permission_desc">Cihazınızın adım sensörünü kullanarak adımlarınızı gerçek zamanlı saymak için bu izin gereklidir.</string>
+    <string name="permission_grant">İzin Ver</string>
+    <string name="permission_settings">Ayarları Aç</string>
+
+    <!-- Unavailable Sensor Info -->
+    <string name="sensor_unavailable_tip">Bu cihazda adım sensörü bulunamadı. Adımlarınızı manuel olarak ekleyebilir veya yürüyüş süresi tutabilirsiniz.</string>
+
+    <!-- Live Walk Session -->
+    <string name="session_title">Yürüyüş Oturumu</string>
+    <string name="session_idle_desc">Süreli bir yürüyüş başlatarak adım, mesafe ve kalori bilginizi kaydedin.</string>
+    <string name="session_start">Yürüyüş Başlat</string>
+    <string name="session_stop">Bitir ve Kaydet</string>
+    <string name="session_cancel">İptal</string>
+    <string name="session_active_badge">Kayıtta</string>
+    <string name="session_saved_toast">Yürüyüş kaydedildi</string>
+    <string name="session_steps_short">%1$s adım</string>
+
+    <!-- Manual Add Dialog -->
+    <string name="manual_dialog_title">Manuel Adım Ekle</string>
+    <string name="manual_dialog_desc">Telefonunuz yanınızda değilken attığınız adımları bugüne ekleyin.</string>
+    <string name="manual_input_label">Adım sayısı</string>
+    <string name="manual_invalid">Lütfen 1 ile 50.000 arasında bir değer girin.</string>
+    <string name="action_cancel">İptal</string>
+    <string name="action_save">Ekle</string>
+    <string name="action_confirm">Onayla</string>
+    <string name="action_delete">Sil</string>
+
+    <!-- History Screen -->
+    <string name="history_title">Geçmiş</string>
+    <string name="period_7_days">7 Gün</string>
+    <string name="period_30_days">30 Gün</string>
+    <string name="summary_total">Toplam</string>
+    <string name="summary_average">Günlük Ort.</string>
+    <string name="summary_best">En İyi Gün</string>
+    <string name="summary_streak">Seri</string>
+    <string name="unit_days">%1$d gün</string>
+    <string name="chart_title">Adım Grafiği</string>
+    <string name="chart_goal_line">Hedef: %1$s</string>
+    <string name="daily_records_title">Günlük Kayıtlar</string>
+    <string name="walk_sessions_title">Kayıtlı Yürüyüşler</string>
+    <string name="history_empty_title">Henüz kayıtlı veri yok</string>
+    <string name="history_empty_desc">Yürümeye başladığınızda veya manuel adım eklediğinizde günlük istatistikleriniz burada görünür.</string>
+    <string name="sessions_empty">Henüz kaydedilmiş bir yürüyüş oturumu yok.</string>
+    <string name="goal_badge_met">Hedef Tamam</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Ayarlar</string>
+    <string name="settings_goal_title">Günlük Adım Hedefi</string>
+    <string name="settings_goal_subtitle">Önerilen günlük hedef genellikle 8.000 – 10.000 adımdır.</string>
+    <string name="settings_body_title">Kişisel Ölçüler</string>
+    <string name="settings_body_desc">Mesafe ve yakılan kalori hesaplamasının doğruluğunu artırır.</string>
+    <string name="settings_stride_label">Adım Uzunluğu</string>
+    <string name="settings_stride_value">%1$d cm</string>
+    <string name="settings_weight_label">Vücut Ağırlığı</string>
+    <string name="settings_weight_value">%1$d kg</string>
+    <string name="settings_theme_title">Görünüm</string>
+    <string name="theme_system">Sistem</string>
+    <string name="theme_light">Açık</string>
+    <string name="theme_dark">Koyu</string>
+    <string name="settings_sensor_title">Sensör Bilgisi</string>
+    <string name="settings_sensor_label">Aktif Kaynak</string>
+    <string name="settings_permission_label">Aktivite İzni</string>
+    <string name="permission_granted_label">Verildi</string>
+    <string name="permission_denied_label">Verilmedi</string>
+    <string name="settings_data_title">Veri Yönetimi</string>
+    <string name="action_reset_today">Bugünün Adımlarını Sıfırla</string>
+    <string name="action_reset_today_desc">Sadece bugünkü sayaç sıfırlanır, geçmiş kayıtlar korunur.</string>
+    <string name="action_clear_all">Tüm Verileri Temizle</string>
+    <string name="action_clear_all_desc">Tüm günlük kayıtlar ve yürüyüş oturumları silinir.</string>
+    <string name="dialog_reset_today_title">Bugünü Sıfırla</string>
+    <string name="dialog_reset_today_msg">Bugün kaydedilen tüm adımlar sıfırlansın mı?</string>
+    <string name="dialog_clear_all_title">Tüm Verileri Sil</string>
+    <string name="dialog_clear_all_msg">Tüm adım geçmişi ve yürüyüş kayıtları kalıcı olarak silinecek. Emin misiniz?</string>
+
+    <!-- Accessibility -->
+    <string name="cd_step_ring">Günlük adım ilerleme göstergesi</string>
+    <string name="cd_decrease">Azalt</string>
+    <string name="cd_increase">Artır</string>
+    <string name="cd_walk_banner">Sabah yürüyüş yolu illüstrasyonu</string>
+    <string name="cd_delete_session">Yürüyüş kaydını sil</string>
+    <string name="cd_goal_met">Günlük hedef tamamlandı</string>
+
+    <!-- Local Email Profile -->
+    <string name="profile_section_title">Hesap ve Profil</string>
+    <string name="profile_local_notice">Bulut senkronizasyonu kapalı. Kayıtlı bilgileriniz yalnızca bu cihazda saklanır.</string>
+    <string name="profile_register_cta">E-posta ile Kayıt Ol</string>
+    <string name="profile_edit_cta">Profili Düzenle</string>
+    <string name="profile_logout_cta">Çıkış Yap</string>
+    <string name="profile_dialog_title">E-posta ile Kayıt Ol</string>
+    <string name="profile_edit_dialog_title">Profili Düzenle</string>
+    <string name="profile_dialog_desc">İlerleme selamlaması ve kişisel profil için adınızı ve e-posta adresinizi girin. Veriler sadece bu cihazda tutulur.</string>
+    <string name="profile_name_label">Ad Soyad</string>
+    <string name="profile_email_label">E-posta Adresi</string>
+    <string name="profile_name_error">Lütfen en az 2 karakterli bir ad girin.</string>
+    <string name="profile_email_error">Lütfen geçerli bir e-posta adresi girin.</string>
+    <string name="profile_save">Kaydet</string>
+    <string name="profile_greeting">Merhaba, %1$s</string>
+    <string name="profile_logout_confirm_title">Çıkış Yap</string>
+    <string name="profile_logout_confirm_msg">Cihazdaki profil bilginiz kaldırılacak. Adım geçmişiniz korunur.</string>
+    <string name="profile_registered_toast">Profil kaydedildi</string>
+    <string name="profile_unregistered_title">Profil oluşturmadınız</string>
+    <string name="profile_unregistered_desc">E-posta ile kayıt olarak kişisel profilinizi oluşturabilirsiniz.</string>
+
+    <!-- Mascot & Widget -->
+    <string name="mascot_section_title">Etkileşimli Maskot</string>
+    <string name="mascot_in_app_title">Uygulama İçi Maskot</string>
+    <string name="mascot_in_app_desc">Arada sırada motivasyon balonları gösterir. Basılı tutarak ekrandan kaldırabilirsiniz.</string>
+    <string name="mascot_widget_title">Ana Ekran Widget\'ı</string>
+    <string name="mascot_widget_desc">Uygulamada değilken ana ekranda küçük maskotu ve adım sayınızı görün. Kaldırmak için widget\'a basılı tutun.</string>
+    <string name="mascot_pin_widget_cta">Ana Ekrana Ekle</string>
+    <string name="mascot_pin_unsupported">Widget eklemek için ana ekranınıza basılı tutup Widget\'lar menüsünden Adım Sayar\'ı seçin.</string>
+    <string name="mascot_pin_requested">Ana ekran onayı gönderildi</string>
+    <string name="mascot_menu_motivate">Motivasyon Göster</string>
+    <string name="mascot_menu_remove">Ekrandan Kaldır</string>
+    <string name="mascot_removed_toast">Maskot kaldırıldı. Ayarlar\'dan tekrar açabilirsiniz.</string>
+    <string name="cd_mascot">Motivasyon maskotu. Konuşma balonu için dokunun, kaldırmak için basılı tutun.</string>
+    <string name="widget_description">Ana ekranda adım sayınızı ve motivasyon konuşma balonlarını gösteren etkileşimli maskot.</string>
+    <string name="widget_steps_format">%1$s adım</string>
+    <string name="widget_hint_tap">Balon için dokun</string>
+
+    <!-- Location & GPS Walk Route -->
+    <string name="location_perm_title">Konum İzni</string>
+    <string name="location_perm_desc">Yürüyüş rotanızı haritada çizmek ve gerçek mesafeyi ölçmek için ön plan konum izni kullanılır.</string>
+    <string name="location_perm_grant">Konum İzni Ver</string>
+    <string name="location_perm_denied_toast">Konum izni olmadan rota çizilemez; yürüyüş adımlarla takip ediliyor.</string>
+    <string name="walk_start_btn">Yürüyüşü Başlat</string>
+    <string name="walk_finish_btn">Yürüyüşü Bitir</string>
+    <string name="walk_gps_active">GPS Aktif</string>
+    <string name="walk_gps_waiting">Konum aranıyor…</string>
+    <string name="walk_gps_off">Konum kapalı</string>
+    <string name="walk_summary_title">Yürüyüş Özeti</string>
+    <string name="walk_summary_distance">Toplam Mesafe</string>
+    <string name="walk_summary_duration">Toplam Süre</string>
+    <string name="walk_summary_steps">Adım Sayısı</string>
+    <string name="walk_summary_calories">Kalori</string>
+    <string name="walk_summary_pace">Ort. Hız</string>
+    <string name="walk_summary_source_gps">GPS Rotası</string>
+    <string name="walk_summary_source_steps">Adım Tahmini</string>
+    <string name="walk_summary_no_route">Bu yürüyüş için GPS konum noktası kaydedilmedi.</string>
+    <string name="walk_summary_start_marker">Başlangıç</string>
+    <string name="walk_summary_end_marker">Bitiş</string>
+    <string name="walk_summary_done">Tamam</string>
+    <string name="walk_route_chip">Rota</string>
+    <string name="walk_tap_to_view_map">Haritada görmek için dokunun</string>
+    <string name="settings_location_label">Konum İzni</string>
+</resources>
