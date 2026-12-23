@@ -5,6 +5,9 @@ on:
     branches: [ main, master ]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     name: Build Debug APK
@@ -60,10 +63,14 @@ jobs:
       - name: Build Debug APK
         run: ./gradlew :app:assembleDebug --no-daemon --stacktrace --no-configuration-cache -Dorg.gradle.jvmargs="-Xmx3g -Dfile.encoding=UTF-8"
 
-      - name: Upload APK artifact
-        uses: actions/upload-artifact@v4
+      - name: Rename APK
+        run: cp app/build/outputs/apk/debug/app-debug.apk AdimSayar.apk
+
+      - name: Publish direct APK Release
+        uses: softprops/action-gh-release@v2
         with:
-          name: AdimSayar-APK
-          path: app/build/outputs/apk/debug/app-debug.apk
-          if-no-files-found: error
-          retention-days: 30
+          tag_name: latest-apk
+          name: Adım Sayar APK
+          body: "Doğrudan indirilebilir APK dosyası (ZIP değildir). İndirip telefonunuza kurabilirsiniz."
+          make_latest: "true"
+          files: AdimSayar.apk
